@@ -40,7 +40,8 @@ void Vista::pausar() {
 void Vista::opcionCargarImagen() {
     std::string ruta;
     std::cout << "\n--- CARGAR IMAGEN ---\n";
-    std::cout << "Ingresa la ruta de la imagen (PNG o JPG): ";
+    //ejemplo (C:\Users\usuario\Desktop\test\imagen.jpg:)
+    std::cout << "Ingresa la ruta de la imagen (PNG o JPG)";
     std::cin >> ruta;
 
     if (sistema->cargarImagen(ruta)) {
@@ -101,6 +102,7 @@ void Vista::opcionGuardarImagen() {
 
     std::string ruta;
     std::cout << "\n--- GUARDAR IMAGEN ---\n";
+    //ejemplo (C:\Users\usuario\Desktop\imagen.jpg:)
     std::cout << "Ingresa la ruta de salida (ej: imagen_censurada.png): ";
     std::cin >> ruta;
 
